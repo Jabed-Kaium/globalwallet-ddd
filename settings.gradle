@@ -1,0 +1,10 @@
+rootProject.name = 'globalwallet-ddd'
+
+include 'libs:shared-kernel'
+
+include 'services:account-service'
+include 'services:transaction-service'
+include 'services:payment-service'
+include 'services:customer-service'
+include 'services:notification-service'
+include 'services:saga-orchestrator'
